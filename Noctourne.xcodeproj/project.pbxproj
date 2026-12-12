@@ -6,8 +6,43 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A7247E2B2DD8A51400A9BAA7 /* Noctourne-watchOS.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = A7247E2A2DD8A51400A9BAA7 /* Noctourne-watchOS.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A73D3AC82DD8B5B60058270E /* Luminare in Frameworks */ = {isa = PBXBuildFile; productRef = A73D3AC72DD8B5B60058270E /* Luminare */; };
+		A73D3AD02DD8B63D0058270E /* Defaults in Frameworks */ = {isa = PBXBuildFile; productRef = A73D3ACF2DD8B63D0058270E /* Defaults */; };
+		A7A70DC92DD9D092003157D8 /* FeedKit in Frameworks */ = {isa = PBXBuildFile; productRef = A7A70DC82DD9D092003157D8 /* FeedKit */; };
+		A7A70DCB2DD9D092003157D8 /* XMLKit in Frameworks */ = {isa = PBXBuildFile; productRef = A7A70DCA2DD9D092003157D8 /* XMLKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A7247E2C2DD8A51400A9BAA7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A7247DD62DD8A3AA00A9BAA7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A7247E292DD8A51400A9BAA7;
+			remoteInfo = "Noctourne-watchOS Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A7247E382DD8A51600A9BAA7 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				A7247E2B2DD8A51400A9BAA7 /* Noctourne-watchOS.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		A7247DDE2DD8A3AA00A9BAA7 /* Noctourne.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Noctourne.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7247E002DD8A46B00A9BAA7 /* Noctourne-tvOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Noctourne-tvOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7247E1E2DD8A51300A9BAA7 /* Noctourne-iOS+visionOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Noctourne-iOS+visionOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7247E2A2DD8A51400A9BAA7 /* Noctourne-watchOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Noctourne-watchOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +51,55 @@
 			path = Noctourne;
 			sourceTree = "<group>";
 		};
+		A7247E012DD8A46B00A9BAA7 /* Noctourne-tvOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Noctourne-tvOS";
+			sourceTree = "<group>";
+		};
+		A7247E102DD8A48500A9BAA7 /* Noctourne-iOS+visionOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Noctourne-iOS+visionOS";
+			sourceTree = "<group>";
+		};
+		A7247E1F2DD8A51300A9BAA7 /* Noctourne-watchOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Noctourne-watchOS";
+			sourceTree = "<group>";
+		};
+		A73D3AC42DD8B1440058270E /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		A7247DDB2DD8A3AA00A9BAA7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7A70DC92DD9D092003157D8 /* FeedKit in Frameworks */,
+				A73D3AD02DD8B63D0058270E /* Defaults in Frameworks */,
+				A73D3AC82DD8B5B60058270E /* Luminare in Frameworks */,
+				A7A70DCB2DD9D092003157D8 /* XMLKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7247DFD2DD8A46B00A9BAA7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7247E1B2DD8A51300A9BAA7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7247E272DD8A51400A9BAA7 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,7 +113,12 @@
 			isa = PBXGroup;
 			children = (
 				A7247DE02DD8A3AA00A9BAA7 /* Noctourne */,
+				A7247E012DD8A46B00A9BAA7 /* Noctourne-tvOS */,
+				A7247E102DD8A48500A9BAA7 /* Noctourne-iOS+visionOS */,
+				A7247E1F2DD8A51300A9BAA7 /* Noctourne-watchOS */,
 				A7247DDF2DD8A3AA00A9BAA7 /* Products */,
+				A73D3AC42DD8B1440058270E /* Shared */,
+				A73D3ACE2DD8B63D0058270E /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -41,8 +126,18 @@
 			isa = PBXGroup;
 			children = (
 				A7247DDE2DD8A3AA00A9BAA7 /* Noctourne.app */,
+				A7247E002DD8A46B00A9BAA7 /* Noctourne-tvOS.app */,
+				A7247E1E2DD8A51300A9BAA7 /* Noctourne-iOS+visionOS.app */,
+				A7247E2A2DD8A51400A9BAA7 /* Noctourne-watchOS.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A73D3ACE2DD8B63D0058270E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -62,12 +157,88 @@
 			);
 			fileSystemSynchronizedGroups = (
 				A7247DE02DD8A3AA00A9BAA7 /* Noctourne */,
+				A73D3AC42DD8B1440058270E /* Shared */,
 			);
 			name = Noctourne;
 			packageProductDependencies = (
+				A73D3AC72DD8B5B60058270E /* Luminare */,
+				A73D3ACF2DD8B63D0058270E /* Defaults */,
+				A7A70DC82DD9D092003157D8 /* FeedKit */,
+				A7A70DCA2DD9D092003157D8 /* XMLKit */,
 			);
 			productName = Noctourne;
 			productReference = A7247DDE2DD8A3AA00A9BAA7 /* Noctourne.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A7247DFF2DD8A46B00A9BAA7 /* Noctourne-tvOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7247E082DD8A46C00A9BAA7 /* Build configuration list for PBXNativeTarget "Noctourne-tvOS" */;
+			buildPhases = (
+				A7247DFC2DD8A46B00A9BAA7 /* Sources */,
+				A7247DFD2DD8A46B00A9BAA7 /* Frameworks */,
+				A7247DFE2DD8A46B00A9BAA7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A7247E012DD8A46B00A9BAA7 /* Noctourne-tvOS */,
+				A73D3AC42DD8B1440058270E /* Shared */,
+			);
+			name = "Noctourne-tvOS";
+			packageProductDependencies = (
+			);
+			productName = "Noctourne-tvOS";
+			productReference = A7247E002DD8A46B00A9BAA7 /* Noctourne-tvOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A7247E1D2DD8A51300A9BAA7 /* Noctourne-iOS+visionOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7247E392DD8A51600A9BAA7 /* Build configuration list for PBXNativeTarget "Noctourne-iOS+visionOS" */;
+			buildPhases = (
+				A7247E1A2DD8A51300A9BAA7 /* Sources */,
+				A7247E1B2DD8A51300A9BAA7 /* Frameworks */,
+				A7247E1C2DD8A51300A9BAA7 /* Resources */,
+				A7247E382DD8A51600A9BAA7 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A7247E2D2DD8A51400A9BAA7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A7247E102DD8A48500A9BAA7 /* Noctourne-iOS+visionOS */,
+				A73D3AC42DD8B1440058270E /* Shared */,
+			);
+			name = "Noctourne-iOS+visionOS";
+			packageProductDependencies = (
+			);
+			productName = "Noctourne-watchOS";
+			productReference = A7247E1E2DD8A51300A9BAA7 /* Noctourne-iOS+visionOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A7247E292DD8A51400A9BAA7 /* Noctourne-watchOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7247E352DD8A51600A9BAA7 /* Build configuration list for PBXNativeTarget "Noctourne-watchOS" */;
+			buildPhases = (
+				A7247E262DD8A51400A9BAA7 /* Sources */,
+				A7247E272DD8A51400A9BAA7 /* Frameworks */,
+				A7247E282DD8A51400A9BAA7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A7247E1F2DD8A51300A9BAA7 /* Noctourne-watchOS */,
+				A73D3AC42DD8B1440058270E /* Shared */,
+			);
+			name = "Noctourne-watchOS";
+			packageProductDependencies = (
+			);
+			productName = "Noctourne-watchOS Watch App";
+			productReference = A7247E2A2DD8A51400A9BAA7 /* Noctourne-watchOS.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -83,6 +254,15 @@
 					A7247DDD2DD8A3AA00A9BAA7 = {
 						CreatedOnToolsVersion = 16.3;
 					};
+					A7247DFF2DD8A46B00A9BAA7 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					A7247E1D2DD8A51300A9BAA7 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					A7247E292DD8A51400A9BAA7 = {
+						CreatedOnToolsVersion = 16.3;
+					};
 				};
 			};
 			buildConfigurationList = A7247DD92DD8A3AA00A9BAA7 /* Build configuration list for PBXProject "Noctourne" */;
@@ -94,18 +274,47 @@
 			);
 			mainGroup = A7247DD52DD8A3AA00A9BAA7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A73D3AC62DD8B5B60058270E /* XCRemoteSwiftPackageReference "Luminare" */,
+				A73D3ACD2DD8B60E0058270E /* XCRemoteSwiftPackageReference "Defaults" */,
+				A7A70DC72DD9D092003157D8 /* XCRemoteSwiftPackageReference "FeedKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A7247DDF2DD8A3AA00A9BAA7 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				A7247DDD2DD8A3AA00A9BAA7 /* Noctourne */,
+				A7247DFF2DD8A46B00A9BAA7 /* Noctourne-tvOS */,
+				A7247E1D2DD8A51300A9BAA7 /* Noctourne-iOS+visionOS */,
+				A7247E292DD8A51400A9BAA7 /* Noctourne-watchOS */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		A7247DDC2DD8A3AA00A9BAA7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7247DFE2DD8A46B00A9BAA7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7247E1C2DD8A51300A9BAA7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7247E282DD8A51400A9BAA7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +331,36 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A7247DFC2DD8A46B00A9BAA7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7247E1A2DD8A51300A9BAA7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7247E262DD8A51400A9BAA7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A7247E2D2DD8A51400A9BAA7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A7247E292DD8A51400A9BAA7 /* Noctourne-watchOS */;
+			targetProxy = A7247E2C2DD8A51400A9BAA7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		A7247DE82DD8A3AC00A9BAA7 /* Debug */ = {
@@ -186,6 +424,7 @@
 				SDKROOT = macosx;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
@@ -242,14 +481,16 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Release;
 		};
 		A7247DEB2DD8A3AC00A9BAA7 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-macOS";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_ENTITLEMENTS = Noctourne/Noctourne.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
@@ -263,20 +504,22 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = omeriadon.Noctourne;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
 		A7247DEC2DD8A3AC00A9BAA7 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-macOS";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_ENTITLEMENTS = Noctourne/Noctourne.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
@@ -290,12 +533,202 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = omeriadon.Noctourne;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A7247E092DD8A46C00A9BAA7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C2HN547N49;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "omeriadon.Noctourne-tvOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 18.4;
+			};
+			name = Debug;
+		};
+		A7247E0A2DD8A46C00A9BAA7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C2HN547N49;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Automatic;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "omeriadon.Noctourne-tvOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 18.4;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A7247E362DD8A51600A9BAA7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-watchOS";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C2HN547N49;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Noctourne-watchOS";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "omeriadon.Noctourne-watchOS";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "omeriadon.Noctourne-iOS-visionOS.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Debug;
+		};
+		A7247E372DD8A51600A9BAA7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-watchOS";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C2HN547N49;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Noctourne-watchOS";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "omeriadon.Noctourne-watchOS";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "omeriadon.Noctourne-iOS-visionOS.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.4;
+			};
+			name = Release;
+		};
+		A7247E3A2DD8A51600A9BAA7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIcon-visionOS AppIcon-iOS";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C2HN547N49;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Noctourne-watchOS";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "omeriadon.Noctourne-iOS-visionOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A7247E3B2DD8A51600A9BAA7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIcon-visionOS AppIcon-iOS";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = C2HN547N49;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Noctourne-watchOS";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "omeriadon.Noctourne-iOS-visionOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -320,7 +753,84 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		A7247E082DD8A46C00A9BAA7 /* Build configuration list for PBXNativeTarget "Noctourne-tvOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7247E092DD8A46C00A9BAA7 /* Debug */,
+				A7247E0A2DD8A46C00A9BAA7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7247E352DD8A51600A9BAA7 /* Build configuration list for PBXNativeTarget "Noctourne-watchOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7247E362DD8A51600A9BAA7 /* Debug */,
+				A7247E372DD8A51600A9BAA7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7247E392DD8A51600A9BAA7 /* Build configuration list for PBXNativeTarget "Noctourne-iOS+visionOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7247E3A2DD8A51600A9BAA7 /* Debug */,
+				A7247E3B2DD8A51600A9BAA7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A73D3AC62DD8B5B60058270E /* XCRemoteSwiftPackageReference "Luminare" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/MrKai77/Luminare";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		A73D3ACD2DD8B60E0058270E /* XCRemoteSwiftPackageReference "Defaults" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/Defaults";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.3;
+			};
+		};
+		A7A70DC72DD9D092003157D8 /* XCRemoteSwiftPackageReference "FeedKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/nmdias/FeedKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A73D3AC72DD8B5B60058270E /* Luminare */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A73D3AC62DD8B5B60058270E /* XCRemoteSwiftPackageReference "Luminare" */;
+			productName = Luminare;
+		};
+		A73D3ACF2DD8B63D0058270E /* Defaults */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A73D3ACD2DD8B60E0058270E /* XCRemoteSwiftPackageReference "Defaults" */;
+			productName = Defaults;
+		};
+		A7A70DC82DD9D092003157D8 /* FeedKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A7A70DC72DD9D092003157D8 /* XCRemoteSwiftPackageReference "FeedKit" */;
+			productName = FeedKit;
+		};
+		A7A70DCA2DD9D092003157D8 /* XMLKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A7A70DC72DD9D092003157D8 /* XCRemoteSwiftPackageReference "FeedKit" */;
+			productName = XMLKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A7247DD62DD8A3AA00A9BAA7 /* Project object */;
 }
